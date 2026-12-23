@@ -8,7 +8,11 @@ A picture editor, a drawing editor and a video editor in one web page. It opens 
 
 ## Watch the two minute tour
 
-[![Watch the tutorial](docs/tutorial.jpg)](media/tutorial.mp4)
+
+
+https://github.com/user-attachments/assets/f7dfc659-344a-4dc6-9407-36cae9560b64
+
+
 
 The same video is built into the app. Press **Tutorial** at the top, and it plays in a small window you can move aside while you follow along. It has captions, and buttons that jump to each part.
 
