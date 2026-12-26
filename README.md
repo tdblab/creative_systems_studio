@@ -11,9 +11,7 @@ A picture editor, a drawing editor and a video editor in one web page. It opens 
 
 
 
-
-https://github.com/user-attachments/assets/0907f57c-69a1-4bd5-b731-d44a439b41cd
-
+https://github.com/user-attachments/assets/81249094-ed58-47ac-bfaf-618e4b4a0bd2
 
 
 
