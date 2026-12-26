@@ -6,6 +6,8 @@ A picture editor, a drawing editor and a video editor in one web page. It opens 
 
 ![Taking the sun out of a picture, trying color looks and adding a filter](docs/demo.gif)
 
+Access the app here: https://tirthadasbanerjee.com/creative_systems_studio/
+
 ## Watch the four minute tour
 
 
