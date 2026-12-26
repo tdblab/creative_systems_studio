@@ -34,7 +34,7 @@ const GRADE=`uniform float ${KEYS.join(',')},uC,uH,uB,gmA,lutA,lutN,seed;uniform
 void main(){vec4 q=texture(t,uv);vec3 c=un(q);vec4 bq=texture(blurT,uv);vec3 B=un(bq);
  if(sp>0.){vec4 n=texture(t,uv+vec2(px.x,0))+texture(t,uv-vec2(px.x,0))+texture(t,uv+vec2(0,px.y))+texture(t,uv-vec2(0,px.y));c+=(c-un(n))*sp*1.4;}
  if(cl!=0.){float l=L(c);c+=(l-L(B))*cl*.9*(1.-pow(abs(2.*l-1.),3.));}
- if(dh!=0.){float A=.9,m=min(B.r,min(B.g,B.b));float tr=max(1.-dh*.75*m,.25);c=mix(c,(c-A)/tr+A,1.);}
+ if(dh!=0.){float f=dh>0.?dh:dh*.6;c+=(c-B)*f*.55;c=(c-vec3(.13*f))/(1.-.13*f)*(1.-.05*f);float y=L(c);c=mix(vec3(y),c,1.+.35*f);}
  c=max(c,0.);c*=exp2(ex);c+=br;c*=vec3(1.+te*.22+ti*.06,1.-ti*.16,1.-te*.26+ti*.06);
  float l=max(L(c),1e-4),x=clamp(l,0.,1.);float nl=l+sh*.95*x*(1.-x)*(1.-x)*(1.-x)*2.2+hi*.8*x*x*x*(1.-x)*1.8+hi*.10*x*x*x*x;c*=max(nl,0.)/l;c+=wh*.22*x*x*x*c+bk*.16*(1.-x)*(1.-x)*(1.-x);
  c=(c-.5)*(ct>0.?1.+ct*1.2:1.+ct*.85)+.5;c=clamp(c,0.,1.);
